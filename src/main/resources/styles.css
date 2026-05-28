@@ -1,0 +1,59 @@
+.dashboard {
+    -fx-background-color: #f4f6f8;
+    -fx-font-family: "Segoe UI", "Arial", sans-serif;
+}
+
+.header {
+    -fx-background-color: linear-gradient(to right, #1e3c72, #2a5298);
+}
+
+.title {
+    -fx-fill: white;
+    -fx-font-size: 26px;
+    -fx-font-weight: bold;
+}
+
+.subtitle {
+    -fx-font-size: 14px;
+    -fx-font-weight: bold;
+    -fx-text-fill: #2a5298;
+}
+
+.action-bar {
+    -fx-background-color: #ffffff;
+    -fx-border-color: #d0d7de;
+    -fx-border-width: 1 0 0 0;
+}
+
+.action-btn {
+    -fx-background-color: #2a5298;
+    -fx-text-fill: white;
+    -fx-font-weight: bold;
+    -fx-padding: 8 16 8 16;
+    -fx-background-radius: 6;
+    -fx-cursor: hand;
+}
+
+.action-btn:hover {
+    -fx-background-color: #1e3c72;
+}
+
+.table-view {
+    -fx-background-color: white;
+    -fx-border-color: #d0d7de;
+    -fx-border-radius: 6;
+}
+
+.table-view .column-header-background {
+    -fx-background-color: #2a5298;
+}
+
+.table-view .column-header .label {
+    -fx-text-fill: white;
+    -fx-font-weight: bold;
+}
+
+.table-row-cell:selected {
+    -fx-background-color: #c7d8f0;
+    -fx-text-fill: black;
+}
