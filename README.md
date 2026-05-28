@@ -57,26 +57,15 @@ src/main/java/com/bank/
 - JDK 17 or higher
 - Maven (or use IntelliJ's bundled Maven)
 
-### From IntelliJ IDEA
-1. Open the project (`File → Open → select project folder`)
-2. Wait for Maven to download JavaFX dependencies
-3. Right-click `BankApp.java` → **Run 'BankApp.main()'**
-
 ### From Command Line
 ```bash
-mvn clean javafx:run
+mvn clean mvn javafx:run  
 ```
-
-## 📸 Screenshots
-
-*(Add screenshots here after running the app)*
 
 ## 👨‍💻 Author
 
 **Aman Gupta**
-- GitHub: [@yourusername](https://github.com/yourusername)
-- LinkedIn: [Aman Gupta](https://linkedin.com/in/yourprofile)
+- GitHub: https://github.com/amangupt11
+- LinkedIn: https://www.linkedin.com/in/aman-gupta-938a14225
 
-## 📄 License
 
-MIT
